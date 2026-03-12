@@ -37,12 +37,3 @@ def run_command(command: str) -> str:
 
 if __name__ == "__main__":
     mcp_server.run(transport="streamable-http", host="localhost", port=8000)
-
-# dotenv.load_dotenv()
-# litellm.api_key = os.getenv("OPENAI_API_KEY")
-
-# response = completion(
-#     model="gpt-3.5-turbo", messages=[{"role": "user", "content": "Hello, how are you?"}]
-# )
-
-# print(response)
